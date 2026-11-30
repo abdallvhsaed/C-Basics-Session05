@@ -15,13 +15,18 @@
             #region question 2
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
             //Why ?
-            Book B1 = new Book();
-            Console.WriteLine(B1.copiesInStock);
+            //Book B1 = new Book();
+            //Console.WriteLine(B1.copiesInStock);
             //it will print 5 because the internal access modifire anyclass inside the project can use it
 
 
             #endregion
-
+            #region question 3
+            //Add a public string Title; field to Book. Set it and print it from Main.
+            Book book = new Book();
+            book.Title = "the way for success";
+            Console.WriteLine(book.Title);
+            #endregion
         }
     }
 }
